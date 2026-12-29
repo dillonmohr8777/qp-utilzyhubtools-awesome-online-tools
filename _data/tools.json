@@ -2020,6 +2020,14 @@
     "featured": false
   },
   {
+    "name": "Spreadsheet Compare",
+    "url": "https://quorumproof.com/tools/spreadsheet-compare/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Compare two Excel, CSV, or TSV spreadsheets by unique key column to find added rows, removed rows, and changed cells privately in your browser.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
